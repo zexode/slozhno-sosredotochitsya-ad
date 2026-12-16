@@ -1,2 +1,1 @@
-
-https://github.com/kintsugiie/slozhno-sosredotochitsya-ad
+https://github.com/zexode/slozhno-sosredotochitsya-ad
