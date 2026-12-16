@@ -1,0 +1,22 @@
+:root {
+  --font: 'IBM Plex Mono', monospace;
+  --background: #000028;
+  --background-image: url('../images/cover-image-dark.png');
+  --foreground: #f1b2ce;
+  --accent: #ff0070;
+  --title-color: #db00ff;
+  --decor-text: #000028;
+  --decoration: #ff0070;
+  --section-heading: #ff0070;
+  --button-hover: rgb(255 0 112 / 40%);
+  --rec-display: inline-flex;
+  --gutter: 10px;
+  --section-gap: 50px;
+}
+
+@media (width >= 768px) {
+  :root {
+    --gutter: 20px;
+    --section-gap: 80px;
+  }
+}
