@@ -144,7 +144,8 @@
 
 .header__theme-menu-button:focus-visible {
   border-block-end-color: currentColor;
-  outline: transparent solid 1px;
+  outline: 1px solid currentColor;
+  outline-offset: 2px;
 }
 
 .header__theme-menu-button_active {
