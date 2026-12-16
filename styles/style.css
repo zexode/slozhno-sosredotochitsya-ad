@@ -35,7 +35,8 @@
 
 .header,
 .footer {
-  min-block-size: max(668px, 100vh);
+  min-block-size: 668px;
+  block-size: 100vh;
   padding: var(--gutter);
 }
 
